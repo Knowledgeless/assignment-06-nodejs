@@ -28,6 +28,18 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (req.url === '/about') {
+    res.writeHead(200, { 'Content-Type': 'text/html' });
+    res.end(renderPage('About Page', 'Learn more about this project and how Node.js handles routes with HTML responses.', 'about'));
+    return;
+  }
+
+  if (req.url === '/contact') {
+    res.writeHead(200, { 'Content-Type': 'text/html' });
+    res.end(renderPage('Contact Page', 'Contact us through this page. The server returns HTML content for each supported route.', 'contact'));
+    return;
+  }
+
   res.writeHead(404, { 'Content-Type': 'text/html' });
   res.end('<h1>404 - Not Found</h1>');
 });
