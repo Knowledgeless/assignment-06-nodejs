@@ -1,0 +1,11 @@
+{
+  "name": "assignment-06-nodejs",
+  "version": "1.0.0",
+  "description": "Simple Node.js HTTP server for Assignment 06",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
